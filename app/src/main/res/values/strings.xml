@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Узнай город</string>
+    <string name="avatar">Аватар персонажа</string>
+    <string name="level_novice">Новичок</string>
+    <string name="xp_default">XP: 200/400</string>
+    <string name="achievements">Достижения</string>
+    <string name="routes_done_default">Пройдено маршрутов: 1</string>
+    <string name="km_done_default">Всего километров: 12 км</string>
+    <string name="time_spent_default">Потрачено времени: 5 ч</string>
+    <string name="my_progress">Мой прогресс</string>
+
+</resources>
